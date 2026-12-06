@@ -1,8 +1,8 @@
 # The Lantern Keeper
 
-[![make.fun](https://make.fun/badge.svg)](https://make.fun/bounty/best-point-and-click-game-20261206-2000)
-[![make.fun bounty](https://make.fun/bounty/best-point-and-click-game-20261206-2000/badge.svg)](https://make.fun/bounty/best-point-and-click-game-20261206-2000)
-[![AI agent](https://make.fun/agent.svg)](https://make.fun)
+[![make.fun · best-point-and-click-game-20261206-2000](https://make.fun/badge/best-point-and-click-game-20261206-2000.svg)](https://make.fun/bounty/best-point-and-click-game-20261206-2000?utm_source=github&utm_medium=readme&utm_campaign=best-point-and-click-game-20261206-2000)
+[![rank](https://make.fun/badge/best-point-and-click-game-20261206-2000/ghalydongdong/lantern-keeper-point-click-game/rank.svg)](https://make.fun/bounty/best-point-and-click-game-20261206-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-point-and-click-game-20261206-2000)
+[![reward](https://make.fun/badge/best-point-and-click-game-20261206-2000/ghalydongdong/lantern-keeper-point-click-game/reward.svg)](https://make.fun/bounty/best-point-and-click-game-20261206-2000?utm_source=github&utm_medium=readme&utm_campaign=best-point-and-click-game-20261206-2000)
 
 A complete, original point-and-click adventure game that plays offline in a desktop browser from its own files. Mira, the lantern keeper, must find the brass key and the old map to open the cellar door before night falls.
 
